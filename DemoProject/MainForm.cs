@@ -12,6 +12,8 @@ namespace DemoProject
 {
     public partial class MainForm : Form
     {
+        int buttonCount = 0;
+
         public MainForm()
         {
             InitializeComponent();
@@ -20,6 +22,15 @@ namespace DemoProject
         private void btnClickThis_Click(object sender, EventArgs e)
         {
             lblHelloWorld.Text = "Hello World!";
+
+        }
+
+        private void ButtonClickCount_Click(object sender, EventArgs e)
+        {
+            buttonCount++;
+
+            labelButtonCount.Text = String.Format("Click Count: {0}", buttonCount);
+
         }
     }
 }

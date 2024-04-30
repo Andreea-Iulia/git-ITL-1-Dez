@@ -1,3 +1,4 @@
 .vs/*
-
-Demoproject/*
+DemoProject/*
+DemoProject/bin/Debug/DemoProject.exe
+DemoProject/bin/Debug/DemoProject.pdb
