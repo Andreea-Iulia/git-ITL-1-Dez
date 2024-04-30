@@ -30,6 +30,24 @@ namespace DemoProject
             label1.Text = Convert.ToString(count);
         }
 
-        
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Random rnd = new Random();
+            int farbe = rnd.Next(0, 5);
+            switch (farbe) {
+                case 1:
+                    button2.BackColor = Color.Blue; break;
+                case 2:
+                    button2.BackColor = Color.White; break;
+                case 3:
+                    button2.BackColor = Color.Red; break;
+                case 4:
+                    button2.BackColor = Color.Green; break;
+                case 5:
+                    button2.BackColor = Color.Yellow; break;
+                default:
+                    button2.BackColor = Color.WhiteSmoke; break;
+            }
+        }
     }
 }
