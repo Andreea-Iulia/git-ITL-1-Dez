@@ -13,11 +13,13 @@ namespace DemoProject
     public partial class MainForm : Form
     {
         private int clickCount = 0;
+        private Random random = new Random();
         
         public MainForm()
         {
             InitializeComponent();
-            this.button1.Click += new EventHandler(this.button1_Click);
+            this.countButton.Click += new EventHandler(this.countButton_Click);
+            this.colorChangeButton.Click += new EventHandler(this.colorChangeButton_Click);
         }
 
         private void btnClickThis_Click(object sender, EventArgs e)
@@ -25,10 +27,18 @@ namespace DemoProject
             lblHelloWorld.Text = "Hello World!";
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void countButton_Click(object sender, EventArgs e)
         {
             clickCount++;
-            button1.Text = $"Klicks: {clickCount}";
+            countButton.Text = $"Klicks: {clickCount}";
+        }
+
+        private void colorChangeButton_Click(object sender, EventArgs e)
+        {
+            int r = random.Next(255);
+            int g = random.Next(255);
+            int b = random.Next(255);
+            colorChangeButton.BackColor = Color.FromArgb(r, g, b);
         }
     }
 }

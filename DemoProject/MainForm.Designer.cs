@@ -31,7 +31,8 @@ namespace DemoProject
         {
             this.btnClickThis = new System.Windows.Forms.Button();
             this.lblHelloWorld = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.countButton = new System.Windows.Forms.Button();
+            this.colorChangeButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
@@ -55,21 +56,32 @@ namespace DemoProject
             this.lblHelloWorld.Size = new System.Drawing.Size(0, 16);
             this.lblHelloWorld.TabIndex = 1;
             // 
-            // button1
+            // countButton
             // 
-            this.button1.Location = new System.Drawing.Point(13, 100);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(108, 31);
-            this.button1.TabIndex = 2;
-            this.button1.Text = "button1";
-            this.button1.UseVisualStyleBackColor = true;
+            this.countButton.Location = new System.Drawing.Point(13, 100);
+            this.countButton.Name = "Count";
+            this.countButton.Size = new System.Drawing.Size(108, 31);
+            this.countButton.TabIndex = 2;
+            this.countButton.Text = "Count";
+            this.countButton.UseVisualStyleBackColor = true;
+            // 
+            // colorChangeButton
+            // 
+            this.colorChangeButton.Location = new System.Drawing.Point(208, 45);
+            this.colorChangeButton.Name = "Change";
+            this.colorChangeButton.Size = new System.Drawing.Size(108, 31);
+            this.colorChangeButton.TabIndex = 3;
+            this.colorChangeButton.Text = "colorChangeButton";
+            this.colorChangeButton.UseVisualStyleBackColor = true;
+            this.colorChangeButton.Click += new System.EventHandler(this.colorChangeButton_Click);
             // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(433, 178);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.colorChangeButton);
+            this.Controls.Add(this.countButton);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
             this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
@@ -84,7 +96,8 @@ namespace DemoProject
 
         private System.Windows.Forms.Button btnClickThis;
         private System.Windows.Forms.Label lblHelloWorld;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button countButton;
+        private System.Windows.Forms.Button colorChangeButton;
     }
 }
 
