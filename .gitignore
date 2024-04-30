@@ -1,2 +1,4 @@
 .vs/*
 DemoProject/obj/*
+DemoProject/bin/Debug/DemoProject.exe
+DemoProject/bin/Debug/DemoProject.pdb
