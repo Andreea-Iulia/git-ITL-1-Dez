@@ -13,6 +13,7 @@ namespace DemoProject
     public partial class MainForm : Form
     {
         int buttonCount = 0;
+        int colorCount = 1;
 
         public MainForm()
         {
@@ -31,6 +32,20 @@ namespace DemoProject
 
             labelButtonCount.Text = String.Format("Click Count: {0}", buttonCount);
 
+        }
+
+        private void changeColor_Click(object sender, EventArgs e)
+        {
+            colorCount++;
+
+            if (colorCount % 2 == 0) {
+                this.changeColor.BackColor = System.Drawing.Color.Red;
+            }
+            else
+            {
+                this.changeColor.BackColor = System.Drawing.Color.Yellow;
+
+            }
         }
     }
 }

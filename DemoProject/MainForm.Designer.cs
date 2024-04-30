@@ -33,6 +33,7 @@ namespace DemoProject
             this.lblHelloWorld = new System.Windows.Forms.Label();
             this.labelButtonCount = new System.Windows.Forms.Label();
             this.ButtonClickCount = new System.Windows.Forms.Button();
+            this.changeColor = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
@@ -69,7 +70,7 @@ namespace DemoProject
             // 
             this.ButtonClickCount.BackColor = System.Drawing.Color.Red;
             this.ButtonClickCount.Location = new System.Drawing.Point(337, 106);
-            this.ButtonClickCount.Margin = new System.Windows.Forms.Padding(0, 0, 0, 0);
+            this.ButtonClickCount.Margin = new System.Windows.Forms.Padding(0);
             this.ButtonClickCount.Name = "ButtonClickCount";
             this.ButtonClickCount.Size = new System.Drawing.Size(125, 40);
             this.ButtonClickCount.TabIndex = 5;
@@ -77,11 +78,23 @@ namespace DemoProject
             this.ButtonClickCount.UseVisualStyleBackColor = false;
             this.ButtonClickCount.Click += new System.EventHandler(this.ButtonClickCount_Click);
             // 
+            // changeColor
+            // 
+            this.changeColor.BackColor = System.Drawing.Color.Yellow;
+            this.changeColor.Location = new System.Drawing.Point(265, 33);
+            this.changeColor.Name = "changeColor";
+            this.changeColor.Size = new System.Drawing.Size(128, 50);
+            this.changeColor.TabIndex = 6;
+            this.changeColor.Text = "Change my color";
+            this.changeColor.UseVisualStyleBackColor = false;
+            this.changeColor.Click += new System.EventHandler(this.changeColor_Click);
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(488, 223);
+            this.Controls.Add(this.changeColor);
             this.Controls.Add(this.ButtonClickCount);
             this.Controls.Add(this.labelButtonCount);
             this.Controls.Add(this.lblHelloWorld);
@@ -101,6 +114,7 @@ namespace DemoProject
         private System.Windows.Forms.Label lblHelloWorld;
         private System.Windows.Forms.Label labelButtonCount;
         private System.Windows.Forms.Button ButtonClickCount;
+        private System.Windows.Forms.Button changeColor;
     }
 }
 
