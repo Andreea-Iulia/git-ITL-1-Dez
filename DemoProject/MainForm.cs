@@ -35,5 +35,10 @@ namespace DemoProject
         {
             btnColourChange.BackColor = Color.Aqua;
         }
+
+        private void btnCloseApplication_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
