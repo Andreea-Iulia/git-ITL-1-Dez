@@ -34,6 +34,7 @@ namespace DemoProject
             this.labelButtonCount = new System.Windows.Forms.Label();
             this.ButtonClickCount = new System.Windows.Forms.Button();
             this.changeColor = new System.Windows.Forms.Button();
+            this.btnCloseApplication = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
@@ -90,15 +91,31 @@ namespace DemoProject
             this.changeColor.Click += new System.EventHandler(this.changeColor_Click);
             // 
             // MainForm
+            // btnCloseApplication
             // 
+            this.btnCloseApplication.Location = new System.Drawing.Point(186, 108);
+            this.btnCloseApplication.Name = "btnCloseApplication";
+            this.btnCloseApplication.Size = new System.Drawing.Size(127, 25);
+            this.btnCloseApplication.TabIndex = 2;
+            this.btnCloseApplication.Text = "Close Application";
+            this.btnCloseApplication.UseVisualStyleBackColor = true;
+            this.btnCloseApplication.Click += new System.EventHandler(this.btnCloseApplication_Click);
+            // 
+            // MainForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(325, 145);
+            this.Controls.Add(this.btnCloseApplication);
             this.ClientSize = new System.Drawing.Size(488, 223);
             this.Controls.Add(this.changeColor);
             this.Controls.Add(this.ButtonClickCount);
             this.Controls.Add(this.labelButtonCount);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
+            this.Name = "MainForm";
+            this.Text = "Form1";
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "MainForm";
             this.ShowIcon = false;
@@ -112,6 +129,7 @@ namespace DemoProject
 
         private System.Windows.Forms.Button btnClickThis;
         private System.Windows.Forms.Label lblHelloWorld;
+        private System.Windows.Forms.Button btnCloseApplication;
         private System.Windows.Forms.Label labelButtonCount;
         private System.Windows.Forms.Button ButtonClickCount;
         private System.Windows.Forms.Button changeColor;

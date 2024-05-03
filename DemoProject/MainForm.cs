@@ -47,5 +47,10 @@ namespace DemoProject
 
             }
         }
+
+        private void btnCloseApplication_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }
