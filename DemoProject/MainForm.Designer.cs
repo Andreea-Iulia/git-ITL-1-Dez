@@ -38,8 +38,8 @@ namespace DemoProject
             // btnClickThis
             // 
             this.btnClickThis.BackColor = System.Drawing.Color.Chartreuse;
-            this.btnClickThis.Location = new System.Drawing.Point(13, 45);
-            this.btnClickThis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnClickThis.Location = new System.Drawing.Point(12, 74);
+            this.btnClickThis.Margin = new System.Windows.Forms.Padding(4);
             this.btnClickThis.Name = "btnClickThis";
             this.btnClickThis.Size = new System.Drawing.Size(108, 31);
             this.btnClickThis.TabIndex = 0;
@@ -58,20 +58,21 @@ namespace DemoProject
             // 
             // countButton
             // 
-            this.countButton.Location = new System.Drawing.Point(13, 100);
-            this.countButton.Name = "Count";
+            this.countButton.Location = new System.Drawing.Point(12, 12);
+            this.countButton.Name = "countButton";
             this.countButton.Size = new System.Drawing.Size(108, 31);
             this.countButton.TabIndex = 2;
             this.countButton.Text = "Count";
             this.countButton.UseVisualStyleBackColor = true;
+            this.countButton.Click += new System.EventHandler(this.countButton_Click_1);
             // 
             // colorChangeButton
             // 
-            this.colorChangeButton.Location = new System.Drawing.Point(208, 45);
-            this.colorChangeButton.Name = "Change";
+            this.colorChangeButton.Location = new System.Drawing.Point(12, 135);
+            this.colorChangeButton.Name = "colorChangeButton";
             this.colorChangeButton.Size = new System.Drawing.Size(108, 31);
             this.colorChangeButton.TabIndex = 3;
-            this.colorChangeButton.Text = "colorChangeButton";
+            this.colorChangeButton.Text = "Change color";
             this.colorChangeButton.UseVisualStyleBackColor = true;
             this.colorChangeButton.Click += new System.EventHandler(this.colorChangeButton_Click);
             // 
@@ -84,7 +85,7 @@ namespace DemoProject
             this.Controls.Add(this.countButton);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "MainForm";
             this.Text = "Demo Project";
             this.ResumeLayout(false);

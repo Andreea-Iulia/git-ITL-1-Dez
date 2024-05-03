@@ -30,7 +30,7 @@ namespace DemoProject
         private void countButton_Click(object sender, EventArgs e)
         {
             clickCount++;
-            countButton.Text = $"Klicks: {clickCount}";
+            countButton.Text = $"Clicks: {clickCount}";
         }
 
         private void colorChangeButton_Click(object sender, EventArgs e)
@@ -39,6 +39,11 @@ namespace DemoProject
             int g = random.Next(255);
             int b = random.Next(255);
             colorChangeButton.BackColor = Color.FromArgb(r, g, b);
+        }
+
+        private void countButton_Click_1(object sender, EventArgs e)
+        {
+
         }
     }
 }
