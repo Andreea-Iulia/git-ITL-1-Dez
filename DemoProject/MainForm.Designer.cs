@@ -33,6 +33,7 @@ namespace DemoProject
             this.lblHelloWorld = new System.Windows.Forms.Label();
             this.countButton = new System.Windows.Forms.Button();
             this.colorChangeButton = new System.Windows.Forms.Button();
+            this.btnCloseApplication = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
@@ -67,6 +68,15 @@ namespace DemoProject
             this.countButton.Click += new System.EventHandler(this.countButton_Click_1);
             // 
             // colorChangeButton
+            // btnCloseApplication
+            // 
+            this.btnCloseApplication.Location = new System.Drawing.Point(186, 108);
+            this.btnCloseApplication.Name = "btnCloseApplication";
+            this.btnCloseApplication.Size = new System.Drawing.Size(127, 25);
+            this.btnCloseApplication.TabIndex = 2;
+            this.btnCloseApplication.Text = "Close Application";
+            this.btnCloseApplication.UseVisualStyleBackColor = true;
+            this.btnCloseApplication.Click += new System.EventHandler(this.btnCloseApplication_Click);
             // 
             this.colorChangeButton.Location = new System.Drawing.Point(12, 135);
             this.colorChangeButton.Name = "colorChangeButton";
@@ -83,6 +93,8 @@ namespace DemoProject
             this.ClientSize = new System.Drawing.Size(433, 178);
             this.Controls.Add(this.colorChangeButton);
             this.Controls.Add(this.countButton);
+            this.ClientSize = new System.Drawing.Size(325, 145);
+            this.Controls.Add(this.btnCloseApplication);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
             this.Margin = new System.Windows.Forms.Padding(4);
@@ -99,6 +111,7 @@ namespace DemoProject
         private System.Windows.Forms.Label lblHelloWorld;
         private System.Windows.Forms.Button countButton;
         private System.Windows.Forms.Button colorChangeButton;
+        private System.Windows.Forms.Button btnCloseApplication;
     }
 }
 
