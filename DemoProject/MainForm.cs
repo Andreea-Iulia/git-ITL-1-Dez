@@ -24,6 +24,11 @@ namespace DemoProject
             lblHelloWorld.Text = "Hello World!";
         }
 
+        private void btnCloseApplication_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
         private void button1_Click(object sender, EventArgs e)
         {
             count++;
