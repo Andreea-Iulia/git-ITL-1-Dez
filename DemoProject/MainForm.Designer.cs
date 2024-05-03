@@ -1,5 +1,4 @@
-﻿
-namespace DemoProject
+﻿namespace DemoProject
 {
     partial class MainForm
     {
@@ -68,6 +67,15 @@ namespace DemoProject
             this.countButton.Click += new System.EventHandler(this.countButton_Click_1);
             // 
             // colorChangeButton
+            // 
+            this.colorChangeButton.Location = new System.Drawing.Point(186, 12);
+            this.colorChangeButton.Name = "colorChangeButton";
+            this.colorChangeButton.Size = new System.Drawing.Size(108, 31);
+            this.colorChangeButton.TabIndex = 3;
+            this.colorChangeButton.Text = "Change color";
+            this.colorChangeButton.UseVisualStyleBackColor = true;
+            this.colorChangeButton.Click += new System.EventHandler(this.colorChangeButton_Click);
+            // 
             // btnCloseApplication
             // 
             this.btnCloseApplication.Location = new System.Drawing.Point(186, 108);
@@ -78,28 +86,19 @@ namespace DemoProject
             this.btnCloseApplication.UseVisualStyleBackColor = true;
             this.btnCloseApplication.Click += new System.EventHandler(this.btnCloseApplication_Click);
             // 
-            this.colorChangeButton.Location = new System.Drawing.Point(12, 135);
-            this.colorChangeButton.Name = "colorChangeButton";
-            this.colorChangeButton.Size = new System.Drawing.Size(108, 31);
-            this.colorChangeButton.TabIndex = 3;
-            this.colorChangeButton.Text = "Change color";
-            this.colorChangeButton.UseVisualStyleBackColor = true;
-            this.colorChangeButton.Click += new System.EventHandler(this.colorChangeButton_Click);
-            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(433, 178);
+            this.ClientSize = new System.Drawing.Size(325, 145);
             this.Controls.Add(this.colorChangeButton);
             this.Controls.Add(this.countButton);
-            this.ClientSize = new System.Drawing.Size(325, 145);
             this.Controls.Add(this.btnCloseApplication);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "MainForm";
-            this.Text = "Demo Project";
+            this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
 
