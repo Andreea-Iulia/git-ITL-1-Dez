@@ -31,14 +31,18 @@ namespace DemoProject
         {
             this.btnClickThis = new System.Windows.Forms.Button();
             this.lblHelloWorld = new System.Windows.Forms.Label();
+            this.btnCounter = new System.Windows.Forms.Button();
+            this.label_counter = new System.Windows.Forms.Label();
+            this.btnColourChange = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
             // 
             this.btnClickThis.BackColor = System.Drawing.Color.Chartreuse;
-            this.btnClickThis.Location = new System.Drawing.Point(12, 60);
+            this.btnClickThis.Location = new System.Drawing.Point(13, 66);
+            this.btnClickThis.Margin = new System.Windows.Forms.Padding(4);
             this.btnClickThis.Name = "btnClickThis";
-            this.btnClickThis.Size = new System.Drawing.Size(81, 25);
+            this.btnClickThis.Size = new System.Drawing.Size(108, 31);
             this.btnClickThis.TabIndex = 0;
             this.btnClickThis.Text = "Click this";
             this.btnClickThis.UseVisualStyleBackColor = false;
@@ -47,18 +51,51 @@ namespace DemoProject
             // lblHelloWorld
             // 
             this.lblHelloWorld.AutoSize = true;
-            this.lblHelloWorld.Location = new System.Drawing.Point(109, 66);
+            this.lblHelloWorld.Location = new System.Drawing.Point(145, 81);
+            this.lblHelloWorld.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblHelloWorld.Name = "lblHelloWorld";
-            this.lblHelloWorld.Size = new System.Drawing.Size(0, 13);
+            this.lblHelloWorld.Size = new System.Drawing.Size(0, 16);
             this.lblHelloWorld.TabIndex = 1;
+            // 
+            // btnCounter
+            // 
+            this.btnCounter.Location = new System.Drawing.Point(13, 119);
+            this.btnCounter.Name = "btnCounter";
+            this.btnCounter.Size = new System.Drawing.Size(108, 31);
+            this.btnCounter.TabIndex = 2;
+            this.btnCounter.Text = "Counter";
+            this.btnCounter.UseVisualStyleBackColor = true;
+            this.btnCounter.Click += new System.EventHandler(this.btnCounter_Click);
+            // 
+            // label_counter
+            // 
+            this.label_counter.AutoSize = true;
+            this.label_counter.Location = new System.Drawing.Point(145, 126);
+            this.label_counter.Name = "label_counter";
+            this.label_counter.Size = new System.Drawing.Size(0, 16);
+            this.label_counter.TabIndex = 3;
+            // 
+            // btnColourChange
+            // 
+            this.btnColourChange.Location = new System.Drawing.Point(13, 12);
+            this.btnColourChange.Name = "btnColourChange";
+            this.btnColourChange.Size = new System.Drawing.Size(108, 31);
+            this.btnColourChange.TabIndex = 4;
+            this.btnColourChange.Text = "Colour";
+            this.btnColourChange.UseVisualStyleBackColor = true;
+            this.btnColourChange.Click += new System.EventHandler(this.btnColourChange_Click);
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(325, 145);
+            this.ClientSize = new System.Drawing.Size(433, 178);
+            this.Controls.Add(this.btnColourChange);
+            this.Controls.Add(this.label_counter);
+            this.Controls.Add(this.btnCounter);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "MainForm";
             this.Text = "Demo Project";
             this.ResumeLayout(false);
@@ -70,6 +107,9 @@ namespace DemoProject
 
         private System.Windows.Forms.Button btnClickThis;
         private System.Windows.Forms.Label lblHelloWorld;
+        private System.Windows.Forms.Button btnCounter;
+        private System.Windows.Forms.Label label_counter;
+        private System.Windows.Forms.Button btnColourChange;
     }
 }
 
