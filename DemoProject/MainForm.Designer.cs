@@ -31,13 +31,18 @@ namespace DemoProject
         {
             this.btnClickThis = new System.Windows.Forms.Button();
             this.lblHelloWorld = new System.Windows.Forms.Label();
+            this.CountBtn = new System.Windows.Forms.Button();
+            this.lblCount = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.ColourBtn = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
             // 
-            this.btnClickThis.Location = new System.Drawing.Point(12, 60);
+            this.btnClickThis.Location = new System.Drawing.Point(16, 74);
+            this.btnClickThis.Margin = new System.Windows.Forms.Padding(4);
             this.btnClickThis.Name = "btnClickThis";
-            this.btnClickThis.Size = new System.Drawing.Size(81, 25);
+            this.btnClickThis.Size = new System.Drawing.Size(108, 31);
             this.btnClickThis.TabIndex = 0;
             this.btnClickThis.Text = "Click this";
             this.btnClickThis.UseVisualStyleBackColor = true;
@@ -46,19 +51,63 @@ namespace DemoProject
             // lblHelloWorld
             // 
             this.lblHelloWorld.AutoSize = true;
-            this.lblHelloWorld.Location = new System.Drawing.Point(109, 66);
+            this.lblHelloWorld.Location = new System.Drawing.Point(145, 81);
+            this.lblHelloWorld.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblHelloWorld.Name = "lblHelloWorld";
-            this.lblHelloWorld.Size = new System.Drawing.Size(0, 13);
+            this.lblHelloWorld.Size = new System.Drawing.Size(0, 16);
             this.lblHelloWorld.TabIndex = 1;
             // 
-            // Form1
+            // CountBtn
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.CountBtn.Location = new System.Drawing.Point(16, 122);
+            this.CountBtn.Name = "CountBtn";
+            this.CountBtn.Size = new System.Drawing.Size(108, 23);
+            this.CountBtn.TabIndex = 2;
+            this.CountBtn.Text = "Count";
+            this.CountBtn.UseVisualStyleBackColor = true;
+            this.CountBtn.Click += new System.EventHandler(this.CountBtn_Click);
+            // 
+            // lblCount
+            // 
+            this.lblCount.AutoSize = true;
+            this.lblCount.Location = new System.Drawing.Point(165, 125);
+            this.lblCount.Name = "lblCount";
+            this.lblCount.Size = new System.Drawing.Size(47, 16);
+            this.lblCount.TabIndex = 3;
+            this.lblCount.Text = "Count: ";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(428, 55);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(44, 16);
+            this.label2.TabIndex = 4;
+            this.label2.Text = "label2";
+            // 
+            // ColourBtn
+            // 
+            this.ColourBtn.Location = new System.Drawing.Point(16, 35);
+            this.ColourBtn.Name = "ColourBtn";
+            this.ColourBtn.Size = new System.Drawing.Size(108, 23);
+            this.ColourBtn.TabIndex = 5;
+            this.ColourBtn.Text = "Colour";
+            this.ColourBtn.UseVisualStyleBackColor = true;
+            this.ColourBtn.Click += new System.EventHandler(this.ColourBtn_Click);
+            // 
+            // MainForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(325, 145);
+            this.ClientSize = new System.Drawing.Size(433, 178);
+            this.Controls.Add(this.ColourBtn);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.lblCount);
+            this.Controls.Add(this.CountBtn);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
-            this.Name = "Form1";
+            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Name = "MainForm";
             this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -69,6 +118,10 @@ namespace DemoProject
 
         private System.Windows.Forms.Button btnClickThis;
         private System.Windows.Forms.Label lblHelloWorld;
+        private System.Windows.Forms.Button CountBtn;
+        private System.Windows.Forms.Label lblCount;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button ColourBtn;
     }
 }
 
