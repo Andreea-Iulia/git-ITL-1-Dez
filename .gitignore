@@ -1,0 +1,8 @@
+# Visual Studio IDE files
+.vs/
+*.suo
+*.user
+
+# Build output
+[Bb]in/
+[Oo]bj/
