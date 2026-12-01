@@ -33,13 +33,14 @@ namespace DemoProject
             this.lblHelloWorld = new System.Windows.Forms.Label();
             this.btnCounter = new System.Windows.Forms.Button();
             this.lblCounter = new System.Windows.Forms.Label();
+            this.btnColor = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnClickThis
             // 
             this.btnClickThis.BackColor = System.Drawing.Color.Chartreuse;
             this.btnClickThis.Location = new System.Drawing.Point(16, 74);
-            this.btnClickThis.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnClickThis.Margin = new System.Windows.Forms.Padding(4);
             this.btnClickThis.Name = "btnClickThis";
             this.btnClickThis.Size = new System.Drawing.Size(108, 31);
             this.btnClickThis.TabIndex = 0;
@@ -75,16 +76,27 @@ namespace DemoProject
             this.lblCounter.TabIndex = 3;
             this.lblCounter.Text = "Clicks: 0";
             // 
+            // btnColor
+            // 
+            this.btnColor.Location = new System.Drawing.Point(294, 81);
+            this.btnColor.Name = "btnColor";
+            this.btnColor.Size = new System.Drawing.Size(75, 23);
+            this.btnColor.TabIndex = 4;
+            this.btnColor.Text = "Change color";
+            this.btnColor.UseVisualStyleBackColor = true;
+            this.btnColor.Click += new System.EventHandler(this.btnColor_Click);
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(653, 420);
+            this.Controls.Add(this.btnColor);
             this.Controls.Add(this.lblCounter);
             this.Controls.Add(this.btnCounter);
             this.Controls.Add(this.lblHelloWorld);
             this.Controls.Add(this.btnClickThis);
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "MainForm";
             this.Text = "Demo Project";
             this.ResumeLayout(false);
@@ -98,6 +110,7 @@ namespace DemoProject
         private System.Windows.Forms.Label lblHelloWorld;
         private System.Windows.Forms.Button btnCounter;
         private System.Windows.Forms.Label lblCounter;
+        private System.Windows.Forms.Button btnColor;
     }
 }
 
