@@ -21,5 +21,12 @@ namespace DemoProject
         {
             lblHelloWorld.Text = "Hello World!";
         }
+
+        private int clickCount = 0;
+        private void btnCounter_Click(object sender, EventArgs e)
+        {
+            clickCount++;
+            lblCounter.Text = "Clicks: " + clickCount;
+        }
     }
 }
